@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Search Download"
+  short_description: "Find papers, then download and summarize."
+  default_prompt: "Use $paper-search-download to search official paper sources, support no-search-MCP discovery when requested, present candidates for selection, then download selected PDFs and write Chinese summaries plus a README."
