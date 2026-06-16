@@ -1,0 +1,3 @@
+display_name: Paper Survey Downloader
+short_description: Search, shortlist, download, and summarize papers.
+default_prompt: Search papers on a computer-science topic, present a broad shortlist with brief Chinese summaries, then download my selected papers into subdirectories with PDFs and structured Chinese Markdown introductions.
