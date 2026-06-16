@@ -1,6 +1,6 @@
 ---
-name: mineru-document-extractor
-description: Extract and convert PDFs, scans, images, Word, PowerPoint, Excel, and web pages with MinerU when you need OCR, table or formula recognition, batch conversion, or clean Markdown, HTML, LaTeX, or DOCX output from difficult documents.
+name: "mineru-document-extractor"
+description: "Extract and convert PDFs, scans, images, Word, PowerPoint, Excel, and web pages with MinerU when you need OCR, table or formula recognition, batch conversion, or clean Markdown, HTML, LaTeX, or DOCX output from difficult documents."
 ---
 
 # MinerU Document Extraction with mineru-open-api

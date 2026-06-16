@@ -37,3 +37,25 @@ C:\Users\<you>\.codex\skills
 ```
 
 Restart Codex after installing or updating skills so the loader can refresh its skill list.
+
+## Update Third-party Skills
+
+To refresh mirrored third-party skills from their upstream GitHub repositories, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1
+```
+
+Update a single third-party skill:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1 -Name context7-mcp
+```
+
+Preview what would be updated:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1 -DryRun
+```
+
+Add `-Install` to copy the refreshed skills into `~/.codex/skills` after updating the repository mirror.

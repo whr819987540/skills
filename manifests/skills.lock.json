@@ -23,6 +23,10 @@
       "upstream_repo": "opendatalab/MinerU-Ecosystem",
       "upstream_path": "skills",
       "ref": "main",
+      "frontmatter_replace": {
+        "name": "mineru-document-extractor",
+        "description": "Extract and convert PDFs, scans, images, Word, PowerPoint, Excel, and web pages with MinerU when you need OCR, table or formula recognition, batch conversion, or clean Markdown, HTML, LaTeX, or DOCX output from difficult documents."
+      },
       "notes": [
         "Installed with skill-installer from the upstream skills directory.",
         "The local SKILL.md frontmatter description is shortened to satisfy Codex's 1024 character description limit."
