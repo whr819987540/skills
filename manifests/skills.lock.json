@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "install_target": "%USERPROFILE%\\.codex\\skills",
+  "install_target": "~/.codex/skills",
   "skills": [
     {
       "name": "paper-survey-downloader",

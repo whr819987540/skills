@@ -26,8 +26,8 @@ Third-party:
 
 From the repository root, run:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/install-skills.ps1
+```console
+python scripts/install_skills.py
 ```
 
 The script copies managed skills into:
@@ -42,20 +42,20 @@ Restart Codex after installing or updating skills so the loader can refresh its 
 
 To refresh mirrored third-party skills from their upstream GitHub repositories, run:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1
+```console
+python scripts/update_third_party_skills.py
 ```
 
 Update a single third-party skill:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1 -Name context7-mcp
+```console
+python scripts/update_third_party_skills.py --name context7-mcp
 ```
 
 Preview what would be updated:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/update-third-party-skills.ps1 -DryRun
+```console
+python scripts/update_third_party_skills.py --dry-run
 ```
 
-Add `-Install` to copy the refreshed skills into `~/.codex/skills` after updating the repository mirror.
+Add `--install` to copy the refreshed skills into `~/.codex/skills` after updating the repository mirror.
