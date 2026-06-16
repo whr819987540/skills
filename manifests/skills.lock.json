@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "install_target": "%USERPROFILE%\\.codex\\skills",
+  "skills": [
+    {
+      "name": "paper-survey-downloader",
+      "type": "authored",
+      "path": "authored/paper-survey-downloader",
+      "install_as": "paper-survey-downloader"
+    },
+    {
+      "name": "paper-search-download",
+      "type": "authored",
+      "path": "authored/paper-search-download",
+      "install_as": "paper-search-download"
+    },
+    {
+      "name": "mineru-document-extractor",
+      "type": "third-party",
+      "path": "third-party/opendatalab/mineru-document-extractor",
+      "install_as": "mineru-document-extractor",
+      "source": "https://github.com/opendatalab/MinerU-Ecosystem/tree/main/skills",
+      "upstream_repo": "opendatalab/MinerU-Ecosystem",
+      "upstream_path": "skills",
+      "ref": "main",
+      "notes": [
+        "Installed with skill-installer from the upstream skills directory.",
+        "The local SKILL.md frontmatter description is shortened to satisfy Codex's 1024 character description limit."
+      ]
+    },
+    {
+      "name": "context7-mcp",
+      "type": "third-party",
+      "path": "third-party/upstash/context7-mcp",
+      "install_as": "context7-mcp",
+      "source": "https://github.com/upstash/context7/tree/master/skills/context7-mcp",
+      "upstream_repo": "upstash/context7",
+      "upstream_path": "skills/context7-mcp",
+      "ref": "master",
+      "notes": [
+        "Installed with skill-installer from the upstream context7-mcp skill directory."
+      ]
+    }
+  ]
+}
